@@ -1,0 +1,124 @@
+{
+  "bakery": {
+    "name": "Sunny Side Bakery",
+    "email": "hello@sunnysidebakery.com",
+    "phone": "(555) 012-3456",
+    "address": "42 Maple Street, Downtown"
+  },
+  "faqs": [
+    {
+      "id": "hours_general",
+      "category": "hours",
+      "questions": ["what are your hours", "when are you open", "what time do you open", "what time do you close", "are you open today", "opening hours", "closing time"],
+      "answer": "We are open Tuesday through Sunday, 7am to 6pm. We are closed on Mondays so our team can rest and prep for the week ahead!"
+    },
+    {
+      "id": "hours_holiday",
+      "category": "hours",
+      "questions": ["holiday hours", "are you open on holidays", "christmas hours", "thanksgiving hours", "are you open on weekends"],
+      "answer": "We are open on most holidays but may have reduced hours. On weekends we are open 7am–6pm as usual. For specific holiday schedules, please check our social media or give us a call at (555) 012-3456."
+    },
+    {
+      "id": "location",
+      "category": "location",
+      "questions": ["where are you located", "what is your address", "how do i find you", "where is the bakery", "directions"],
+      "answer": "We are located at 42 Maple Street, Downtown — just two blocks from City Hall Park. There is free street parking available on Maple Street and a public lot on Oak Avenue nearby."
+    },
+    {
+      "id": "menu_general",
+      "category": "menu",
+      "questions": ["what do you sell", "what is on the menu", "what do you have", "what can i buy", "what are your products"],
+      "answer": "We offer fresh-baked artisan bread, croissants, muffins, scones, danish pastries, cookies, brownies, and seasonal specials. We also make custom cakes and cupcakes for special occasions!"
+    },
+    {
+      "id": "menu_bread",
+      "category": "menu",
+      "questions": ["what bread do you have", "do you sell sourdough", "what loaves do you make", "bread options"],
+      "answer": "Our bread selection includes sourdough, whole wheat, rye, focaccia, baguettes, and our famous honey oat loaf. Bread is baked fresh daily and sells out fast — we recommend arriving before noon for the best selection!"
+    },
+    {
+      "id": "menu_pastries",
+      "category": "menu",
+      "questions": ["what pastries do you have", "do you have croissants", "muffins", "do you have danish", "what sweet things do you sell"],
+      "answer": "Our pastry case features butter croissants, almond croissants, blueberry muffins, lemon poppy seed muffins, cinnamon rolls, fruit danishes, and our rotating seasonal special. Everything is made from scratch each morning."
+    },
+    {
+      "id": "custom_cakes",
+      "category": "ordering",
+      "questions": ["can i order a custom cake", "do you make wedding cakes", "birthday cake", "custom order", "special order", "can you make a cake for my event"],
+      "answer": "Yes! We love making custom cakes and cupcakes for birthdays, weddings, and all occasions. Orders require at least 72 hours notice. Please call us at (555) 012-3456 or email hello@sunnysidebakery.com to discuss your order and get a quote."
+    },
+    {
+      "id": "ordering_online",
+      "category": "ordering",
+      "questions": ["can i order online", "do you have online ordering", "can i place an order ahead", "preorder", "pick up order"],
+      "answer": "We currently do not offer online ordering, but you are welcome to call us at (555) 012-3456 to place an order for pick-up. Walk-ins are always welcome too!"
+    },
+    {
+      "id": "delivery",
+      "category": "ordering",
+      "questions": ["do you deliver", "can you deliver to my house", "delivery options", "do you ship"],
+      "answer": "We do not offer delivery or shipping at this time. All orders are available for pick-up in-store at 42 Maple Street. We hope to offer local delivery in the future — stay tuned!"
+    },
+    {
+      "id": "pricing_general",
+      "category": "pricing",
+      "questions": ["how much does it cost", "what are your prices", "price list", "how much is a croissant", "how much is a loaf of bread"],
+      "answer": "Our prices vary by item. As a guide: individual pastries range from $3–$6, bread loaves from $7–$12, and custom cakes start at $45. For a full price list or custom cake quotes, please visit us in-store or call (555) 012-3456."
+    },
+    {
+      "id": "allergens_gluten",
+      "category": "allergens",
+      "questions": ["do you have gluten free options", "gluten free", "celiac", "gluten intolerance", "wheat allergy"],
+      "answer": "We do offer a small selection of gluten-free items, but please be aware that our kitchen processes wheat flour and we cannot guarantee a gluten-free environment. We strongly recommend speaking with our staff in person or calling us if you have celiac disease or a serious gluten allergy."
+    },
+    {
+      "id": "allergens_nuts",
+      "category": "allergens",
+      "questions": ["do you use nuts", "nut allergy", "peanuts", "tree nuts", "almond allergy", "are there nuts in your products"],
+      "answer": "Some of our products contain tree nuts (such as almond croissants and certain seasonal items). Our kitchen handles nuts regularly. If you have a nut allergy, please speak directly with our staff before purchasing — we take allergies very seriously."
+    },
+    {
+      "id": "allergens_dairy",
+      "category": "allergens",
+      "questions": ["dairy free", "vegan options", "do you have dairy free", "lactose intolerance", "egg free"],
+      "answer": "Most of our baked goods contain dairy and/or eggs. We offer a limited selection of vegan items which rotate seasonally. Please ask our staff about current vegan options when you visit, or call ahead to confirm availability."
+    },
+    {
+      "id": "payment",
+      "category": "payment",
+      "questions": ["what payment do you accept", "do you take cards", "cash only", "credit card", "apple pay", "contactless payment"],
+      "answer": "We accept cash, all major credit and debit cards, and contactless payments including Apple Pay and Google Pay. We do not accept checks."
+    },
+    {
+      "id": "wifi",
+      "category": "amenities",
+      "questions": ["do you have wifi", "is there wifi", "can i work there", "do you have seating"],
+      "answer": "Yes! We have free WiFi and a cozy seating area with about 12 seats. You are welcome to enjoy your treats in-store. We kindly ask that solo customers limit seating to one hour during peak morning hours (8am–10am)."
+    },
+    {
+      "id": "catering",
+      "category": "ordering",
+      "questions": ["do you cater", "catering", "bulk order", "office order", "can i order for a group", "event catering"],
+      "answer": "We offer catering for events and offices! For orders of 12+ items, we recommend calling ahead at least 48 hours in advance at (555) 012-3456 or emailing hello@sunnysidebakery.com so we can make sure everything is ready for you."
+    },
+    {
+      "id": "social_media",
+      "category": "general",
+      "questions": ["instagram", "social media", "do you have instagram", "facebook", "follow you online", "where can i find you online"],
+      "answer": "You can find us on Instagram and Facebook @SunnySideBakery! We post our daily specials, seasonal items, and behind-the-scenes baking content. Give us a follow to stay up to date!"
+    },
+    {
+      "id": "freshness",
+      "category": "general",
+      "questions": ["how fresh is your bread", "when is bread baked", "is everything made fresh", "what time is bread ready", "when do you bake"],
+      "answer": "Everything is baked fresh every morning starting at 4am. Bread and pastries are typically on the shelf by 7am when we open. For the freshest selection, we recommend coming in before noon — popular items like sourdough and croissants often sell out by early afternoon!"
+    },
+    {
+      "id": "gift_cards",
+      "category": "general",
+      "questions": ["do you have gift cards", "gift card", "gift certificate", "buying a gift"],
+      "answer": "Yes, we sell gift cards in-store in any amount starting at $10. They make a wonderful gift for any occasion! Gift cards can be purchased and redeemed in-store."
+    }
+  ]
+}

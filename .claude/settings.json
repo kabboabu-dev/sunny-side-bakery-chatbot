@@ -1,0 +1,8 @@
+{
+  "project": "Chatbot demo",
+  "framework": "WAT",
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}
